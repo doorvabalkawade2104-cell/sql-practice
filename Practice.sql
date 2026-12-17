@@ -113,6 +113,9 @@ FROM Investor;
 
 RENAME TABLE Investor TO Investor_Details;
 
+-- For truncate 
+ALTER TABLE Investor_Details
+DROP FOREIGN KEY fk_employee;
 
 -- Q15. Delete all records using the TRUNCATE command.
 
