@@ -1,5 +1,6 @@
 -- Q1. Create a database and two tables in it.
 
+
 CREATE DATABASE CompanyDB;
 
 USE CompanyDB;
